@@ -37,3 +37,6 @@ All credentials are read from environment variables — nothing is hardcoded:
 
 ## Notes
 This is a focused, self-contained pipeline extracted from a larger personal content-automation project. Credentials, OAuth files, and rendered media are intentionally excluded.
+
+---
+**More of my work:** [vault-x](https://github.com/leegoldmd-beep/vault-x) (AI business-ops platform) · [honest-backtester](https://github.com/leegoldmd-beep/honest-backtester) · [all repos](https://github.com/leegoldmd-beep)
