@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+config/client_secrets.json
+*.mp3
+*.mp4
+*.wav
+venv/
+.venv/
